@@ -1,5 +1,13 @@
 # SERP X-Ray 🔍
 
+<p align="center">
+  <a href="https://github.com/Peter-Grishechkin/serp-xray/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Peter-Grishechkin/serp-xray?label=release&color=f0702e"></a>
+  <img alt="macOS 13 or later" src="https://img.shields.io/badge/macOS-13%2B-1f2328?logo=apple">
+  <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-arm64-1f2328">
+  <a href="https://github.com/Peter-Grishechkin/serp-xray/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Peter-Grishechkin/serp-xray/total?color=5bd16b"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-5ab0e8"></a>
+</p>
+
 A local web tool for competitive SERP analysis. It takes a search query → parses the top-20 results via SerpAPI → extracts Knowledge Graph entities from every page via OpenRouter (LLM) → compares them against your page → builds a gap graph → returns a prioritized action checklist.
 
 ## What it is
