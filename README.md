@@ -10,6 +10,8 @@
 
 A local web tool for competitive SERP analysis. It takes a search query → parses the top-20 results via SerpAPI → extracts Knowledge Graph entities from every page via OpenRouter (LLM) → compares them against your page → builds a gap graph → returns a prioritized action checklist.
 
+Project page: [serp-xray – entity gap analysis of your page vs. the top 20](https://grish.me/en/projects/serp-xray/?utm_source=github&utm_medium=social&utm_campaign=readme)
+
 ## What it is
 
 The tool helps SEO specialists quickly understand:
